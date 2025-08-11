@@ -14,11 +14,11 @@ The report includes:
 ## 📂 Project Structure
 
 road_accident_project/
-│
-├── accidents.csv # Dataset containing accident records
-├── main.py # Main Python script for analysis & report generation
-├── accident_report.pdf # Output PDF report with charts & tables
-└── README.md # Project documentation
+├── main.py                # Main script
+├── road_accidents.csv     # Dataset
+├── charts/                # Saved charts
+├── report.pdf             # Generated PDF report
+
 
 ## ⚙️ Requirements
 Install dependencies using:
